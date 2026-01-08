@@ -59,18 +59,12 @@ This project demonstrates practical React Native skills, API integration, and cl
 ---
 
 ## 📦 Installation & Run
-git clone https://github.com/your-username/weather-app.git
+git clone https://github.com/AbdujalilovIsmoil/mobile-weather-app.git
 cd weather-app
 npm install
 npx react-native run-android
 # or
 npx react-native run-ios
-
----
-
-## 🔐 Environment Variables
-Create a `.env` file and add:
-WEATHER_API_KEY=your_api_key_here
 
 ---
 
