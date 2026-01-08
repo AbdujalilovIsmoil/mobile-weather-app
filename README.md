@@ -59,15 +59,13 @@ This project demonstrates practical React Native skills, API integration, and cl
 ---
 
 ## 📦 Installation & Run
-git clone https://github.com/AbdujalilovIsmoil/mobile-weather-app.git
-cd weather-app
-npm install
-npx react-native run-android
-# or
-npx react-native run-ios
+- git clone https://github.com/AbdujalilovIsmoil/mobile-weather-app.git
+- cd weather-app
+- npm install
+- For android: npx react-native run-android
+- For ios: npx react-native run-ios
 
 ---
 
 ## ✨ Author
-Frontend Engineer  
-@ismoilabdujalilov
+Frontend Engineer - https://t.me/ismoilabdujalilov
